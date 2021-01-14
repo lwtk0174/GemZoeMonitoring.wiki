@@ -1,6 +1,6 @@
 # Intro video
 
-[![intro](link)(https://www.youtube.com/watch?v=uAT4HF7xRMw)
+[![intro](https://www.youtube.com/watch?v=uAT4HF7xRMw)
 
 
 # Uitleg
